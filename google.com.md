@@ -1,1 +1,1 @@
-google
+[googol](google.com)
